@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>TecniFix</title>
+</head>
+
+<body id="laptops">
+    <header>
+    </header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <h1>TecnoFix</h1>
+        </div>
+
+        <div class="menu">
+            <a href="#productos">Productos</a>
+            <a href="#servicios">Reparaciones</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+
+        <div class="buscador">
+            <input type="text" placeholder="Buscar...">
+
+            <button class="user-btn">👤</button>
+
+            <button class="cart-btn" onclick="toggleCart()">
+                🛒 <span id="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <h1>Laptops</h1>
+            <a href="index.html#servicios" class="btn">Volver</a>
+        </section>
+        <div class="filters">
+            <button class="filter-btn" onclick="filterCards(this, 'all')">Todos</button>
+            <button class="filter-btn" onclick="filterCards(this, 'trabajo')">Trabajo</button>
+            <button class="filter-btn" onclick="filterCards(this, 'gaming')">Gaming</button>
+            <button class="filter-btn" onclick="filterCards(this, 'estudiante')">Estudiante</button>
+            <button class="filter-btn" onclick="filterCards(this, 'oferta')">Ofertas</button>
+        </div>
+
+        <section id="productos">
+            <h2>🛒 Productos</h2>
+
+            <div class="productos">
+
+                <div class="card" data-category="trabajo">
+                    <span class="card-badge nuevo">Nuevo</span>
+                    <div class="slider">
+                        <img src="img/mac1.webp" class="active" alt="MacBook 1">
+                        <img src="img/mac2.webp" alt="MacBook 2">
+                        <img src="img/mac3.webp" alt="MacBook 3">
+
+                        <button onclick="prevImage(this)">◀</button>
+                        <button onclick="nextImage(this)">▶</button>
+                    </div>
+                    <div class="card-brand">Apple</div>
+                    <h3>MacBook Air M2</h3>
+                    <div class="stars">★★★★★ <span>(499)</span></div>
+                    <p class="card-specs">M2 chip · 8GB RAM · 256GB SSD · 13.6"</p>
+                    <p>S/.4299</p>
+                    <button onclick="addToCart('MacBook Air M2', 4299)">Agregar al carrito
+                    </button>
+                </div>
+                <div class="card" data-category="gaming">
+                    <span class="card-badge oferta">Oferta</span>
+                    <div class="slider">
+                        <img src="img/asus1.jpg" class="active" alt="Asus 1">
+                        <img src="img/asus2.jpg" alt="Asus 2">
+                        <img src="img/asus3.jpg" alt="Asus 3">
+
+                        <button onclick="prevImage(this)">◀</button>
+                        <button onclick="nextImage(this)">▶</button>
+                    </div>
+
+                    <div class="card-brand">Asus</div>
+                    <h3>Asus ROG</h3>
+                    <div class="stars">★★★★ <span>(356)</span></div>
+                    <p class="card-specs">Intel Core i7 · 16GB RAM · 1TB SSD · RTX 4060</p>
+                    <p class="price-old">S/. 5000</p>
+                    <p class="price">S/. 4500</p>
+                    <button onclick="addToCart('Asus ROG', 4500)">Agregar al carrito</button>
+                </div>
+
+
+                <div class="card" data-category="estudiante">
+                    <div class="slider">
+                        <img src="img/lenovo1.webp" class="active" alt="Lenovo1">
+                        <img src="img/lenovo2.webp" alt="Lenovo 2">
+                        <img src="img/lenovo3.webp" alt="Lenovo 3">
+                        <button onclick="prevImage(this)">◀</button>
+                        <button onclick="nextImage(this)">▶</button>
+                    </div>
+
+                    <div class="card-brand">Lenovo</div>
+                    <h3>Lenovo IdeaPad</h3>
+                    <div class="stars">★★★★★ <span>(405)</span></div>
+                    <p class="card-specs">Intel Core i5 · 8GB RAM · 512GB SSD · 14"</p>
+                    <p>S/.2800</p>
+                    <button onclick="addToCart('Lenovo IdeaPad', 2800)">Agregar al carrito</button>
+                </div>
+
+                <div class="card" data-category="oferta">
+                    <div class="slider">
+                        <span class="card-badge oferta">Oferta</span>
+                        <img src="img/hp1.webp" class="active" alt="HP 1">
+                        <img src="img/hp2.webp" alt="HP 2">
+                        <img src="img/hp3.webp" alt="HP 3">
+                        <button onclick="prevImage(this)">◀</button>
+                        <button onclick="nextImage(this)">▶</button>
+                    </div>
+
+                    <div class="card-brand">HP</div>
+                    <h3>HP Pavilion</h3>
+                    <div class="stars">★★★★★ <span>(333)</span></div>
+                    <p class="card-specs">Intel Core i5 · 8GB RAM · 512GB SSD · 15.6"</p>
+                    <p class="price-old">S/. 3000</p>
+                    <p class="price">S/. 2500</p>
+                    <button onclick="addToCart('HP Pavilion', 2500)">Agregar al carrito</button>
+                </div>
+
+                <div class="card" data-category="trabajo">
+                    <div class="slider">
+                        <img src="img/DELL1.webp" class="active" alt="Dell 1">
+                        <img src="img/DELL2.webp" alt="Dell 2">
+                        <img src="img/DELL3.webp" alt="Dell 3">
+                        <button onclick="prevImage(this)">◀</button>
+                        <button onclick="nextImage(this)">▶</button>
+                    </div>
+
+                    <div class="card-brand">Dell</div>
+                    <h3>Dell Inspiron</h3>
+                    <div class="stars">★★★ <span>(230)</span></div>
+                    <div class="card-specs">Intel Core i5 · 8GB RAM · 512GB SSD · 15.6"</div>
+                    <p>S/.3100</p>
+                    <button onclick="addToCart('Dell Inspiron', 3100)">Agregar al carrito</button>
+                </div>
+
+            </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Los Chabales S.A. - Todos los derechos reservados</p>
+    </footer>
+
+    <div id="cart-panel">
+        <button onclick="toggleCart()" style="float:right;">✖</button>
+        <h3>🛒 Carrito</h3>
+        <div id="cart-items"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

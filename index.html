@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>TecnoFix - Venta y Reparación</title>
+</head>
+<body>
+
+<header>
+</header>
+<!--Agregar funciones de inicio de sesion de ususarios, de admin
+    funciones de creacion de ofertas-->
+<nav class="navbar">
+
+    <div class="logo">
+    <h1>TecnoFix</h1>
+    </div>
+
+    <div class="menu">
+        <a href="#productos">Productos</a>
+        <a href="#servicios">Reparaciones</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+
+    <div class="buscador">
+        <input type="text" placeholder="Buscar...">
+
+        <button class="user-btn">👤</button>
+    
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </button>
+    </div>
+</nav>
+
+<section class="banner">
+    <h1>Todo en tecnología en un solo lugar</h1>
+    <p>Compra, repara y mejora tus dispositivos</p>
+</section>
+
+<main class="container">
+
+    <section id="productos">
+        <h2>🛒 Productos</h2>
+
+        <div class="productos">
+
+            <div class="card">
+                <img src="img/iphone.jpg" alt="Smartphone">
+                <h3>Smartphones</h3>
+                <a href="celulares.html" class="btn">Visitar</a>
+            </div>
+
+            <div class="card">
+                <img src="img/laptop.jpg" alt="Laptop">
+                <h3>Laptops</h3>
+                <a href="laptops.html" class="btn">Visitar</a>
+            </div>
+
+            <div class="card">
+                <img src="img/auriculares.png" alt="Periféricos">
+                <h3>Periféricos</h3>
+                <a href="perifericos.html" class="btn">Visitar</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <h2>🔧 Servicios de Reparación</h2>
+
+        <div class="servicios">
+            <div class="card">
+                <h3>Soporte Técnico Avanzado</h3>
+                <p>Servicios personalizados para el ámbito profesional.</p>
+                <a href="avanzado.html" class="btn">Solicitar</a>
+            </div>
+        </div>
+    </section>
+    <section class="formulario">
+        <h2>📩 Contáctanos</h2>
+
+        <form id="formContacto1" novalidate>
+            <input type="text" placeholder="Motivo" required>
+            <input type="text" placeholder="Nombre" required>
+            <input type="text" placeholder="Teléfono" required>
+            <input type="email" placeholder="Correo" required>
+            <textarea placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    <section id="contacto">
+        <h2>📞 Contacto</h2>
+        <p>Email: contacto@loschabalessa.com</p>
+        <p>Teléfono: +51 999 999 999</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Los Chabales S.A. - Todos los derechos reservados</p>
+</footer>
+
+<div id="cart-panel">
+    <button onclick="toggleCart()" style="float:right;">✖</button>
+    <h3>🛒 Carrito</h3>
+    <div id="cart-items"></div>
+</div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

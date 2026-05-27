@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>TecniFix</title>
+</head>
+<body id="Celulares">
+    <header>
+    </header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+        <h1>TecnoFix</h1>
+        </div>
+
+        <div class="menu">
+            <a href="#productos">Productos</a>
+            <a href="#servicios">Reparaciones</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+
+        <div class="buscador">
+            <input type="text" placeholder="Buscar...">
+
+            <button class="user-btn">👤</button>
+    
+            <button class="cart-btn" onclick="toggleCart()">
+                🛒 <span id="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+        <h1>Celulares</h1>
+        <a href="index.html#servicios" class="btn">Volver</a>
+        </section>
+        <div class="filters">
+            <button class="filter-btn" onclick="filterCards(this, 'all')">Todos</button>
+            <button class="filter-btn" onclick="filterCards(this, 'gaming')">Gaming</button>
+            <button class="filter-btn" onclick="filterCards(this, 'barato')">Barato</button>
+            <button class="filter-btn" onclick="filterCards(this, 'premium')">Premium</button>
+            <button class="filter-btn" onclick="filterCards(this, 'camara')">Cámara</button>
+            <button class="filter-btn" onclick="filterCards(this, 'oferta')">Ofertas</button>
+        </div>
+
+        <section id="productos">
+        <h2>🛒 Productos</h2>
+
+        <div class="productos">
+
+            <div class="card" data-category="premium">
+                <span class="card-badge nuevo">Nuevo</span>
+                <div class="slider">
+                    <img src="img/17_pro_max_azul.webp" class="active" alt="iPhone 17 Pro Max - Azul Oscuro" title="iPhone 17 Pro Max - Azul Oscuro">
+                    <img src="img/17_promax_blanco-O.webp" alt="iPhone 17 Pro Max - Blanco" title="iPhone 17 Pro Max - Blanco">
+                    <img src="img/17promax_naranja.jpg" alt="iPhone 17 Pro Max - Naranja" title="iPhone 17 Pro Max - Naranja">
+                </div>
+                <div class="card-brand">Apple</div>
+                <h3>iPhone 17 Pro Max</h3>
+                <div class="stars">★★★★★ <span>(520)</span></div>
+                <p class="card-specs">A19 Pro chip · 8GB RAM · 256GB · 6.9"</p>
+                <p class="price">S/.5200</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #303097;" onclick="changeImage(this, 0)" title="Azul Oscuro"></button>
+                    <button class="color-btn" style="background-color: #ffffff; border: 1px solid #ccc;" onclick="changeImage(this, 1)" title="Blanco"></button>
+                    <button class="color-btn" style="background-color: #ff8801;" onclick="changeImage(this, 2)" title="Naranja"></button>
+                </div>
+                <button onclick="addToCart('iPhone 17 Pro Max', 5200)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="premium">
+                <div class="slider">
+                    <img src="img/16promax_desierto.jpg" class="active" alt="iPhone 16 Pro Max - Desierto" title="iPhone 16 Pro Max - Desierto">
+                    <img src="img/16promax_gris.jpg" alt="iPhone 16 Pro Max - Gris" title="iPhone 16 Pro Max - Gris">
+                    <img src="img/compare-iphone-16-pro-titanio-preto (1).avif" alt="iPhone 16 Pro Max - Negro" title="iPhone 16 Pro Max - Negro">
+                </div>
+                <div class="card-brand">Apple</div>
+                <h3>iPhone 16 Pro Max</h3>
+                <div class="stars">★★★★★ <span>(499)</span></div>
+                <p class="card-specs">A18 Pro chip · 8GB RAM · 256GB · 6.9"</p>
+                <p class="price">S/.4600</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #f3bc8c;" onclick="changeImage(this, 0)" title="Desierto"></button>
+                    <button class="color-btn" style="background-color: #626166;" onclick="changeImage(this, 1)" title="Gris"></button>
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 2)" title="Negro"></button>
+                </div>
+                <button onclick="addToCart('iPhone 16 Pro Max', 4600)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="premium">
+                <div class="slider">
+                    <img src="img/15promax_gris.jpg" class="active" alt="iPhone 15 Pro Max - Gris" title="iPhone 15 Pro Max - Gris">
+                    <img src="img/15promax_azul.jpg" alt="iPhone 15 Pro Max - Azul Oscuro" title="iPhone 15 Pro Max - Azul Oscuro">
+                    <img src="img/15promax_blanco.jpg" alt="iPhone 15 Pro Max - Blanco" title="iPhone 15 Pro Max - Blanco">
+                </div>
+                <div class="card-brand">Apple</div>
+                <h3>iPhone 15 Pro Max</h3>
+                <div class="stars">★★★★★ <span>(450)</span></div>
+                <p class="card-specs">A17 Pro chip · 8GB RAM · 256GB · 6.7"</p>
+                <p class="price">S/.4250</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #808080;" onclick="changeImage(this, 0)" title="Gris"></button>
+                    <button class="color-btn" style="background-color: #00008b;" onclick="changeImage(this, 1)" title="Azul Oscuro"></button>
+                    <button class="color-btn" style="background-color: #ffffff; border: 1px solid #ccc;" onclick="changeImage(this, 2)" title="Blanco"></button>
+                </div>
+                <button onclick="addToCart('iPhone 15 Pro Max', 4250)">Agregar al carrito</button>
+            </div>
+
+
+
+            <div class="card" data-category="barato">
+                <div class="slider">
+                    <img src="img/samsuga15_negro.jpg" class="active" alt="Samsung Galaxy A15 - Negro" title="Samsung Galaxy A15 - Negro">
+                    <img src="img/samsunga15_blanco.jpg" alt="Samsung Galaxy A15 - Blanco" title="Samsung Galaxy A15 - Blanco">
+                    <img src="img/samsunga15_amarillo.jpg" alt="Samsung Galaxy A15 - Amarillo" title="Samsung Galaxy A15 - Amarillo">
+                </div>
+                <div class="card-brand">Samsung</div>
+                <h3>Samsung Galaxy A15</h3>
+                <div class="stars">★★★★ <span>(260)</span></div>
+                <p class="card-specs">Exynos 1330 · 6GB RAM · 128GB · 6.5"</p>
+                <p class="price">S/.499</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 0)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #ffffff; border: 1px solid #ccc;" onclick="changeImage(this, 1)" title="Blanco"></button>
+                    <button class="color-btn" style="background-color: #ffff00;" onclick="changeImage(this, 2)" title="Amarillo"></button>
+                </div>
+                <button onclick="addToCart('Samsung Galaxy A15', 499)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="barato">
+                <div class="slider">
+                    <img src="img/xiaomiredmi13c_negro.jpg" class="active" alt="Xiaomi Redmi 13C - Negro" title="Xiaomi Redmi 13C - Negro">
+                    <img src="img/xiaomiredmi13c_verde.jpg" alt="Xiaomi Redmi 13C - Verde" title="Xiaomi Redmi 13C - Verde">
+                    <img src="img/xiaomiredmi13c_azul.jpg" alt="Xiaomi Redmi 13C - Azul" title="Xiaomi Redmi 13C - Azul">
+                </div>
+                <div class="card-brand">Xiaomi</div>
+                <h3>Xiaomi Redmi 13C</h3>
+                <div class="stars">★★★★ <span>(315)</span></div>
+                <p class="card-specs">MediaTek Dimensity 6100+ · 8GB RAM · 256GB · 6.52"</p>
+                <p class="price">S/.399</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 0)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #92d392;" onclick="changeImage(this, 1)" title="Verde"></button>
+                    <button class="color-btn" style="background-color: #6baed7;" onclick="changeImage(this, 2)" title="Azul"></button>
+                </div>
+                <button onclick="addToCart('Xiaomi Redmi 13C', 399)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="barato">
+                <div class="slider">
+                    <img src="img/motogpower2025_gris.jpg" class="active" alt="Moto G Power 2025 - Gris" title="Moto G Power 2025 - Gris">
+                    <img src="img/motogpower2025_negro.jpg" alt="Moto G Power 2025 - Negro" title="Moto G Power 2025 - Negro">
+                    <img src="img/motogpower2025_verde.jpg" alt="Moto G Power 2025 - Verde" title="Moto G Power 2025 - Verde">
+                </div>
+                <div class="card-brand">Motorola</div>
+                <h3>Moto G Power 2025</h3>
+                <div class="stars">★★★★ <span>(245)</span></div>
+                <p class="card-specs">MediaTek Helio G81 · 8GB RAM · 256GB · 6.7"</p>
+                <p class="price">S/.599</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #808080;" onclick="changeImage(this, 0)" title="Gris"></button>
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 1)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #2c6d2c;" onclick="changeImage(this, 2)" title="Verde"></button>
+                </div>
+                <button onclick="addToCart('Moto G Power 2025', 599)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="camara">
+                <div class="slider">
+                    <img src="img/samsungs25ultra_negro.jpg" class="active" alt="Samsung Galaxy S25 Ultra - Negro" title="Samsung Galaxy S25 Ultra - Negro">
+                    <img src="img/samsunggalaxys25_gris.jpg" alt="Samsung Galaxy S25 Ultra - Gris" title="Samsung Galaxy S25 Ultra - Gris">
+                    <img src="img/samsunggalaxys25ultra_dorado.jpg" alt="Samsung Galaxy S25 Ultra - Dorado" title="Samsung Galaxy S25 Ultra - Dorado">
+                </div>
+                <div class="card-brand">Samsung</div>
+                <h3>Samsung Galaxy S25 Ultra</h3>
+                <div class="stars">★★★★★ <span>(405)</span></div>
+                <p class="card-specs">Snapdragon 8 Elite · 12GB RAM · 512GB · 6.9"</p>
+                <p class="price">S/.3499</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 0)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #a9a5a5;" onclick="changeImage(this, 1)" title="Gris"></button>
+                    <button class="color-btn" style="background-color: #dfbf0c;" onclick="changeImage(this, 2)" title="Dorado"></button>
+                </div>
+                <button onclick="addToCart('Samsung Galaxy S25 Ultra', 3499)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="camara">
+                <div class="slider">
+                    <img src="img/xiaomi17ultra_verde.jpg" class="active" alt="Xiaomi 17 Ultra - Verde" title="Xiaomi 17 Ultra - Verde">
+                    <img src="img/xiaomi17ultra_blanco.jpg" alt="Xiaomi 17 Ultra - Blanco" title="Xiaomi 17 Ultra - Blanco">
+                    <img src="img/xiaomi17ultra_negro.jpg" alt="Xiaomi 17 Ultra - Negro" title="Xiaomi 17 Ultra - Negro">
+                </div>
+                <div class="card-brand">Xiaomi</div>
+                <h3>Xiaomi 17 Ultra</h3>
+                <div class="stars">★★★★★ <span>(380)</span></div>
+                <p class="card-specs">Snapdragon 8 Gen 3 · 16GB RAM · 512GB · 6.73"</p>
+                <p class="price">S/.4999</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #2c872c;" onclick="changeImage(this, 0)" title="Verde"></button>
+                    <button class="color-btn" style="background-color: #ffffff; border: 1px solid #ccc;" onclick="changeImage(this, 1)" title="Blanco"></button>
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 2)" title="Negro"></button>
+                </div>
+                <button onclick="addToCart('Xiaomi 17 Ultra', 2999)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="camara">
+                <div class="slider">
+                    <img src="img/oppox7ultra_azul.jpg" class="active" alt="Oppo Find X7 Ultra - Azul" title="Oppo Find X7 Ultra - Azul">
+                    <img src="img/oppox7ultra_negro.jpg" alt="Oppo Find X7 Ultra - Negro" title="Oppo Find X7 Ultra - Negro">
+                    <img src="img/oppox7ultra_marron.webp" alt="Oppo Find X7 Ultra - Marrón" title="Oppo Find X7 Ultra - Marrón">
+                </div>
+                <div class="card-brand">Oppo</div>
+                <h3>Oppo Find X7 Ultra</h3>
+                <div class="stars">★★★★★ <span>(365)</span></div>
+                <p class="card-specs">Snapdragon 8 Elite · 16GB RAM · 512GB · 6.82"</p>
+                <p class="price">S/.1799</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #007aff;" onclick="changeImage(this, 0)" title="Azul"></button>
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 1)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #8b4513;" onclick="changeImage(this, 2)" title="Marrón"></button>
+                </div>
+                <button onclick="addToCart('Oppo Find X7 Ultra', 2799)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="gaming">
+                <div class="slider">
+                    <img src="img/pocox8promax_celeste.jpg" class="active" alt="Poco x8 pro max - Celeste" title="Poco x8 pro max - Celeste">
+                    <img src="img/pocox8promax.jpg" alt="Poco x8 pro max - Blanco" title="Poco x8 pro max - Blanco">
+                    <img src="img/pocox8promax_negro.jpg" alt="Poco x8 pro max - Negro" title="Poco x8 pro max - Negro">
+                </div>
+                <div class="card-brand">Poco</div>
+                <h3>Poco x8 pro max</h3>
+                <div class="stars">★★★★ <span>(255)</span></div>
+                <div class="card-specs">Dimensity 9500s · 12GB RAM · 512GB · 6.83"</div>
+                <p class="price">S/.2000</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #5adaee;" onclick="changeImage(this, 0)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #ffffff; border: 1px solid #ccc;" onclick="changeImage(this, 1)" title="Blanco"></button>
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 2)" title="Gris"></button>
+                </div>
+                <button onclick="addToCart('Poco x8 pro max', 2000)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="gaming">
+                <div class="slider">
+                    <img src="img/redmagic9pro_blanco.jpg" class="active" alt="Red Magic 9 Pro - Blanco" title="Red Magic 9 Pro - Blanco">
+                    <img src="img/redmagic9pro_letra_dorado.jpg" alt="Red Magic 9 Pro - Plateado" title="Red Magic 9 Pro - Plateado">
+                    <img src="img/redmagic9pro_negro.jpg" alt="Red Magic 9 Pro - Negro" title="Red Magic 9 Pro - Negro">
+                </div>
+                <div class="card-brand">Nubia</div>
+                <h3>Red Magic 9 Pro</h3>
+                <div class="stars">★★★★ <span>(280)</span></div>
+                <div class="card-specs">Snapdragon 8 Elite · 16GB RAM · 512GB · 6.86"</div>
+                <p class="price">S/.5299</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #ffffff; border: 1px solid #ccc;" onclick="changeImage(this, 0)" title="Blanco"></button>
+                    <button class="color-btn" style="background-color: #c0c0c0;" onclick="changeImage(this, 1)" title="Plateado"></button>
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 2)" title="Negro"></button>
+                </div>
+                <button onclick="addToCart('Red Magic 9 Pro', 1799)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="gaming">
+                <div class="slider">
+                    <img src="img/iqoo12_blanco.jpg" class="active" alt="iQOO 12 - Blanco" title="iQOO 12 - Blanco">
+                    <img src="img/iqoo12_negro.jpg" alt="iQOO 12 - Negro" title="iQOO 12 - Negro">
+                    <img src="img/iqoo12_rojo.jpg" alt="iQOO 12 - Rojo" title="iQOO 12 - Rojo">
+                </div>
+                <div class="card-brand">iQOO</div>
+                <h3>iQOO 12</h3>
+                <div class="stars">★★★★ <span>(340)</span></div>
+                <div class="card-specs">Snapdragon 8 Gen 3 · 12GB RAM · 512GB · 6.82"</div>
+                <p class="price">S/.1699</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #ffffff; border: 1px solid #ccc;" onclick="changeImage(this, 0)" title="Blanco"></button>
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 1)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #ff0000;" onclick="changeImage(this, 2)" title="Rojo"></button>
+                </div>
+                <button onclick="addToCart('iQOO 12', 1699)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="oferta">
+                <span class="card-badge oferta">Oferta</span>
+                <div class="slider">
+                    <img src="img/pocox6pro_negro.jpg" class="active" alt="Poco X6 Pro - Negro" title="Poco X6 Pro - Negro">
+                    <img src="img/pocox6pro_amarrillo.jpg" alt="Poco X6 Pro - Amarillo" title="Poco X6 Pro - Amarillo">
+                    <img src="img/pocox6pro_gris.jpg" alt="Poco X6 Pro - Gris" title="Poco X6 Pro - Gris">
+                </div>
+                <div class="card-brand">Poco</div>
+                <h3>Poco X6 Pro</h3>
+                <div class="stars">★★★★ <span>(412)</span></div>
+                <p class="card-specs">MediaTek Dimensity 920 · 8GB RAM · 256GB · 6.67"</p>
+                <p class="price-old">S/.1999</p>
+                <p class="price">S/.999</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 0)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #ffff00;" onclick="changeImage(this, 1)" title="Amarillo"></button>
+                    <button class="color-btn" style="background-color: #808080;" onclick="changeImage(this, 2)" title="Gris"></button>
+                </div>
+                <button onclick="addToCart('Poco X6 Pro', 999)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="oferta">
+                <span class="card-badge oferta">Oferta</span>
+                <div class="slider">
+                    <img src="img/realme70.jpg" class="active" alt="Realme Narzo 70 - Verde" title="Realme Narzo 70 - Verde">
+                    <img src="img/realme70_celeste.jpg" alt="Realme Narzo 70 - Azul" title="Realme Narzo 70 - Azul">
+                    <img src="img/realme70_dorado.jpg" alt="Realme Narzo 70 - Negro" title="Realme Narzo 70 - Negro">
+                </div>
+                <div class="card-brand">Realme</div>
+                <h3>Realme Narzo 70</h3>
+                <div class="stars">★★★★ <span>(387)</span></div>
+                <p class="card-specs">MediaTek Helio G99 · 8GB RAM · 128GB · 6.5"</p>
+                <p class="price-old">S/.1499</p>
+                <p class="price">S/.749</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #307730;" onclick="changeImage(this, 0)" title="Verde"></button>
+                    <button class="color-btn" style="background-color: #8ebae9;" onclick="changeImage(this, 1)" title="Azul"></button>
+                    <button class="color-btn" style="background-color: #cbcb0c;" onclick="changeImage(this, 2)" title="Negro"></button>
+                </div>
+                <button onclick="addToCart('Realme Narzo 70', 749)">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-category="oferta">
+                <span class="card-badge oferta">Oferta</span>
+                <div class="slider">
+                    <img src="img/honorx8b_negro.jpg" class="active" alt="Honor X8B - Negro" title="Honor X8B - Negro">
+                    <img src="img/honorx8b_blanco.jpg" alt="Honor X8B - Plata" title="Honor X8B - Plata">
+                    <img src="img/honorx8b_verde.jpg" alt="Honor X8B - Verde" title="Honor X8B - Verde">
+                </div>
+                <div class="card-brand">Honor</div>
+                <h3>Honor X8B</h3>
+                <div class="stars">★★★★ <span>(298)</span></div>
+                <p class="card-specs">MediaTek Helio G88 · 8GB RAM · 128GB · 6.7"</p>
+                <p class="price-old">S/.1799</p>
+                <p class="price">S/.799</p>
+                <div class="color-buttons">
+                    <button class="color-btn" style="background-color: #000000;" onclick="changeImage(this, 0)" title="Negro"></button>
+                    <button class="color-btn" style="background-color: #eceaea;" onclick="changeImage(this, 1)" title="Plata"></button>
+                    <button class="color-btn" style="background-color: #92ce92;" onclick="changeImage(this, 2)" title="Verde"></button>
+                </div>
+                <button onclick="addToCart('Honor X8B', 799)">Agregar al carrito</button>
+            </div>
+
+        </div>
+    </section>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Los Chabales S.A. - Todos los derechos reservados</p>
+    </footer>
+
+    <div id="cart-panel">
+        <button onclick="toggleCart()" style="float:right;">✖</button>
+        <h3>🛒 Carrito</h3>
+        <div id="cart-items"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

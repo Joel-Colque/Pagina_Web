@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoFix - Periféricos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="perifericos">
+
+<header></header>
+
+
+<nav class="navbar">
+
+    <div class="logo">
+        <h1>TecnoFix</h1>
+    </div>
+
+    <div class="menu">
+        <a href="index.html#productos">Productos</a>
+        <a href="index.html#servicios">Reparaciones</a>
+        <a href="index.html#contacto">Contacto</a>
+    </div>
+
+    <div class="buscador">
+        <input type="text" placeholder="Buscar periféricos...">
+
+        <button class="user-btn">👤</button>
+
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </button>
+    </div>
+
+</nav>
+
+
+<main>
+
+    <section>
+        <h1>🖥️ Periféricos</h1>
+        <a href="index.html#productos" class="btn">Volver</a>
+    </section>
+
+    
+    <div class="filters">
+        <button class="filter-btn" onclick="filterCards(this, 'all')">Todos</button>
+        <button class="filter-btn" onclick="filterCards(this, 'gaming')">Gaming</button>
+        <button class="filter-btn" onclick="filterCards(this, 'barato')">Económico</button>
+        <button class="filter-btn" onclick="filterCards(this, 'premium')">Premium</button>
+        <button class="filter-btn" onclick="filterCards(this, 'oferta')">Ofertas</button>
+    </div>
+
+  
+    <section id="productos">
+        <h2>🛒 Periféricos disponibles</h2>
+
+        <div class="productos">
+
+           
+            <div class="card" data-category="gaming">
+                <span class="card-badge nuevo">Nuevo</span>
+                <div class="slider">
+                     <button class="slider-btn prev" onclick="moveSlide(this, -1)">❮</button>
+                     <img src="img/Auricular_gaming.webp" class="active" alt="Auriculares gaming">
+                     <img src="img/Auricular_gaming2.webp" alt="Auriculares gaming">
+                     <button class="slider-btn next" onclick="moveSlide(this, 1)">❯</button>
+                </div>
+                <div class="card-brand">HyperX</div>
+                <h3> Auriculares HyperX Cloud Alpha</h3>
+                <div class="stars">★★★★★ <span>(320)</span></div>
+                <p class="card-specs">Sonido 7.1 · Micrófono · RGB</p>
+                <p class="price">S/.350</p>
+                <button onclick="addToCart(' Auriculares HyperX Cloud Alpha', 350)">Agregar al carrito</button>
+            </div>
+
+            
+            <div class="card" data-category="gaming">
+                <div class="slider">
+                     <button class="slider-btn prev" onclick="moveSlide(this, -1)">❮</button>
+                     <img src="img/Teclado_gaming.jpg" class="active" alt="Teclado mecánico RGB">
+                     <img src="img/Teclado_gaming2.jpg" alt="Teclado mecánico RGB">
+                     <button class="slider-btn next" onclick="moveSlide(this, 1)">❯</button>
+                </div>
+                <div class="card-brand">Razer</div>
+                <h3>Teclado Mecanico Razer BlackWidow</h3>
+                <div class="stars">★★★★★ <span>(410)</span></div>
+                <p class="card-specs">Switch Green · RGB · Mecánico</p>
+                <p class="price">S/.520</p>
+                <button onclick="addToCart('Teclado Mecanico Razer BlackWidow', 520)">Agregar al carrito</button>
+            </div>
+
+           
+            <div class="card" data-category="gaming">
+                <div class="slider">
+                     <button class="slider-btn prev" onclick="moveSlide(this, -1)">❮</button>
+                     <img src="img/Mouse_gaming.webp" class="active" alt="Mouse gamer">
+                     <img src="img/Mouse_gaming2.webp" alt="Mouse gamer">
+                     <button class="slider-btn next" onclick="moveSlide(this, 1)">❯</button>
+                </div>
+                <div class="card-brand">Logitech</div>
+                <h3>Mouse Gamer Logitech G502</h3>
+                <div class="stars">★★★★★ <span>(500)</span></div>
+                <p class="card-specs">HERO Sensor · RGB · 25K DPI</p>
+                <p class="price">S/.250</p>
+                <button onclick="addToCart('Mouse Gamer Logitech G502', 250)">Agregar al carrito</button>
+            </div>
+
+            
+            <div class="card" data-category="barato">
+                <div class="slider">
+                     <button class="slider-btn prev" onclick="moveSlide(this, -1)">❮</button>
+                     <img src="img/Mouse_basico.webp" class="active" alt="Mouse básico negro">
+                     <img src="img/Mouse_basico2.webp" alt="Mouse básico negro">
+                     <button class="slider-btn next" onclick="moveSlide(this, 1)">❯</button>
+                </div>
+                <div class="card-brand">Teraware</div>
+                <h3>Mouse Básico USB Teraware</h3>
+                <div class="stars">★★★ <span>(150)</span></div>
+                <p class="card-specs">1200 DPI · USB</p>
+                <p class="price">S/.25</p>
+                <button onclick="addToCart('Mouse Básico USB Teraware', 25)">Agregar al carrito</button>
+            </div>
+
+       
+            <div class="card" data-category="barato">
+                <div class="slider">
+                     <button class="slider-btn prev" onclick="moveSlide(this, -1)">❮</button>
+                     <img src="img/Teclado_basico.webp" class="active" alt="Teclado básico negro">
+                     <img src="img/Teclado_basico2.webp" alt="Teclado básico negro">
+                     <button class="slider-btn next" onclick="moveSlide(this, 1)">❯</button>
+                </div>
+                <div class="card-brand">Logitech</div>
+                <h3>Teclado Básico Logitech</h3>
+                <div class="stars">★★★ <span>(120)</span></div>
+                <p class="card-specs">Membrana · USB</p>
+                <p class="price">S/.45</p>
+                <button onclick="addToCart('Teclado Básico Logitech', 45)">Agregar al carrito</button>
+            </div>
+
+            
+            <div class="card" data-category="premium">
+                <span class="card-badge">Premium</span>
+                <div class="slider">
+                     <button class="slider-btn prev" onclick="moveSlide(this, -1)">❮</button>
+                     <img src="img/Auriculares_pro.webp" class="active" alt="Auriculares premium negro">
+                     <img src="img/Auriculares_pro2.webp" alt="Auriculares premium negro">
+                     <button class="slider-btn next" onclick="moveSlide(this, 1)">❯</button>
+                </div>
+                <div class="card-brand">SteelSeries</div>
+                <h3>Auriculares Arctis Nova Pro</h3>
+                <div class="stars">★★★★★ <span>(280)</span></div>
+                <p class="card-specs">Hi-Fi Audio · Cancelación ruido</p>
+                <p class="price">S/.950</p>
+                <button onclick="addToCart('Arctis Nova Pro', 950)">Agregar al carrito</button>
+            </div>
+
+          
+            <div class="card" data-category="oferta">
+                <span class="card-badge oferta">Oferta</span>
+                <div class="slider">
+                     <!-- Botón izquierda -->
+                     <button class="slider-btn prev" onclick="moveSlide(this, -1)">❮</button>
+                     <img src="img/Mouse_oferta.webp" class="active" alt="Mouse oferta RGB">
+                     <img src="img/Mouse_oferta2.webp" alt="Mouse oferta RGB">
+                      <!-- Botón derecha -->
+                     <button class="slider-btn next" onclick="moveSlide(this, 1)">❯</button>
+                </div>
+            
+                <div class="card-brand">Redragon</div>
+                <h3>Mouse Redragon M602</h3>
+                <div class="stars">★★★★ <span>(210)</span></div>
+                <p class="card-specs">RGB · 7200 DPI</p>
+                <p class="price-old">S/.120</p>
+                <p class="price">S/.70</p>
+                <button onclick="addToCart('Redragon M602', 70)">Agregar al carrito</button>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+
+<footer>
+    <p>&copy; 2026 TecnoFix - Todos los derechos reservados</p>
+</footer>
+
+
+<div id="cart-panel">
+    <button onclick="toggleCart()" style="float:right;">✖</button>
+    <h3>🛒 Carrito</h3>
+    <div id="cart-items"></div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

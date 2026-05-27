@@ -1,0 +1,64 @@
+/* SLIDER */
+.slider {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* IMÁGENES */
+.slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+  transition: opacity 0.3s ease;
+}
+
+.slider img.active {
+  display: block;
+}
+
+/* BOTONES LATERALES */
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  border: none;
+  color: white;
+  font-size: 22px;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: 0.3s;
+  z-index: 2;
+}
+
+/* IZQUIERDA */
+.slider-btn.prev {
+  left: 10px;
+}
+
+/* DERECHA */
+.slider-btn.next {
+  right: 10px;
+}
+
+/* HOVER */
+.slider-btn:hover {
+  background: rgba(108, 99, 255, 0.7);
+  box-shadow: 0 0 10px #6c63ff;
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* SOLO APARECEN AL HACER HOVER EN LA CARD */
+.slider-btn {
+  opacity: 0;
+}
+
+.card:hover .slider-btn {
+  opacity: 1;
+}
